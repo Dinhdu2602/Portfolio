@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, HashRouter, Routes, Route } from 'react-router-dom';
 import Portfolio from './components/Portfolio';
 import Graduation from './components/Graduation';
 import PageToggle from './components/PageToggle';
@@ -23,8 +23,10 @@ function App() {
     localStorage.setItem('theme', newTheme);
   };
 
+  const AppRouter = process.env.NODE_ENV === 'production' ? HashRouter : BrowserRouter;
+
   return (
-    <Router>
+    <AppRouter>
       <div className="App">
         <PageToggle />
         <Routes>
@@ -38,7 +40,7 @@ function App() {
           />
         </Routes>
       </div>
-    </Router>
+    </AppRouter>
   );
 }
 

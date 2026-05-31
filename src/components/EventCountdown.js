@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import './EventCountdown.css';
 
 // Countdown to graduation ceremony date
-export default function EventCountdown({ target = new Date('2025-11-27T11:00:00+07:00') }) {
+export default function EventCountdown({ target = new Date('2026-06-10T08:00:00+07:00') }) {
   const [timeLeft, setTimeLeft] = useState(() => calcTimeLeft(target));
   const [finished, setFinished] = useState(false);
 

@@ -10,25 +10,25 @@ function Graduation() {
     const contacts = [
         {
             name: 'Số điện thoại',
-            phone: '0366441295',
-            phoneNumber: '0366441295',
+            phone: '0336114707',
+            phoneNumber: '0336114707',
             avatar: '👨‍🎓'
         },
         {
             name: 'Zalo',
-            phone: '0386441295',
-            phoneNumber: '0386441295',
+            phone: '0336114707',
+            phoneNumber: '0336114707',
             avatar: '👩‍🎓'
         },
     ];
 
     const generateCalendar = () => {
-        // Compute November calendar for the graduation year (2025)
-        const year = 2025;
-        const monthIndex = 10; // November (0 = Jan)
+        // Compute June calendar for the graduation year (2026)
+        const year = 2026;
+        const monthIndex = 5; // June (0 = Jan)
 
-        // Days in November (handles leap years correctly)
-        const daysInNovember = new Date(year, monthIndex + 1, 0).getDate();
+        // Days in June (handles leap years correctly)
+        const daysInJune = new Date(year, monthIndex + 1, 0).getDate();
 
         // JS getDay(): 0 = Sun, 1 = Mon, ... 6 = Sat
         // We use 0 = Mon ... 6 = Sun in the UI, so convert accordingly
@@ -42,9 +42,9 @@ function Graduation() {
             days.push(<div key={`empty-${i}`} className="calendar-day empty"></div>);
         }
 
-        // Add all days of November
-        for (let day = 1; day <= daysInNovember; day++) {
-            const isEventDay = day === 27;
+        // Add all days of June
+        for (let day = 1; day <= daysInJune; day++) {
+            const isEventDay = day === 10;
             days.push(
                 <div key={day} className={`calendar-day ${isEventDay ? 'event-day' : ''}`}>
                     {day}
@@ -65,7 +65,7 @@ function Graduation() {
                     <div className="flower-overlay"></div>
                 </div>
                 <motion.div className="grad-hero-content" initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 1 }}>
-                    <motion.h1 className="grad-logo" whileHover={{ scale: 1.05 }}>To Hoang Huy</motion.h1>
+                    <motion.h1 className="grad-logo" whileHover={{ scale: 1.05 }}>Nguyễn Trương Đình Du</motion.h1>
                     <motion.h2 className="grad-title" initial={{ scale: 0.8 }} animate={{ scale: 1 }} transition={{ duration: 0.8 }}>GRADUATION</motion.h2>
                 </motion.div>
                 <div className="grad-floating-decor">
@@ -83,7 +83,7 @@ function Graduation() {
                 </div>
                 <motion.div className="graduate-image" whileHover={{ scale: 1.02 }}>
                     <div className="image-placeholder">
-                        <img className="graduate-photo" src="/assets/avtt.png" alt="Graduate" />
+                        <img className="graduate-photo" src="/assets/Avatar3.JPG" alt="Graduate" />
                     </div>
                 </motion.div>
                 <EventCountdown />
@@ -93,7 +93,7 @@ function Graduation() {
             <motion.section className="calendar-section section-hero" initial={{ opacity: 0, y: 60 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.9 }}>
                 <h2 className="section-title">Thời gian</h2>
                 <div className="calendar-container">
-                    <h3 className="calendar-month">Tháng 11</h3>
+                    <h3 className="calendar-month">Tháng 6</h3>
                     <div className="calendar-header">
                         <div>Mon</div>
                         <div>Tue</div>
@@ -108,7 +108,7 @@ function Graduation() {
                     </div>
                 </div>
                 <div className="time-details">
-                    {[{ from: '16:00' }, { to: '17:00' }].map((t, i) => (
+                    {[{ from: '08:00' }, { to: '11:00' }].map((t, i) => (
                         <motion.div key={i} className="time-card" whileHover={{ scale: 1.04 }}>
                             <FaClock className="time-icon" />
                             <div>
@@ -138,7 +138,7 @@ function Graduation() {
                     <h3>Trường Đại học Công nghệ Thông tin</h3>
                     <div className="location-image"><img className="school-img" src="/assets/school.png" alt="School" /></div>
                     <div className="map-link-row">
-                        <a className="map-link" href="https://www.google.com/maps/search/?api=1&query=10.8556,106.7702" target="_blank" rel="noopener noreferrer">
+                        <a className="map-link" href="https://www.google.com/maps/place/Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+C%C3%B4ng+ngh%E1%BB%87+Th%C3%B4ng+tin+-+%C4%90HQG+TP.HCM/@10.8700141,106.7981832,17z/data=!3m1!4b1!4m6!3m5!1s0x317527587e9ad5bf:0xafa66f9c8be3c91!8m2!3d10.8700089!4d106.8030541!16s%2Fm%2F02qqlmm?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
                             Mở vị trí trên Google Maps
                         </a>
                     </div>
@@ -207,7 +207,7 @@ function Graduation() {
                         <h2 className="ngl-heading">Mình xin nhận lời chúc qua tin nhắn ạ</h2>
                         <p className="ngl-desc">Mọi điều đều có thể nói ra ở đây - tình iu có thể không cần để tên ạ!!</p>
                         <motion.a
-                            href="https://ngl.link/huy64710"
+                            href="https://padlet.com/dinhduforwork/loi-chuc-tot-nghiep-danh-cho-dinh-u-25emb2q0uakue7xo"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="ngl-cta-btn"
@@ -233,7 +233,7 @@ function Graduation() {
 
 
             {/* Footer */}
-            <footer className="graduation-footer"><p>Made with ❤️ for Graduation Ceremony 2025</p></footer>
+            <footer className="graduation-footer"><p>Made with ❤️ for Graduation Ceremony 2026</p></footer>
         </div>
     );
 }
