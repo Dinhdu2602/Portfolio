@@ -3,7 +3,7 @@ import './MapViewer.css';
 
 // Bản đồ tĩnh với focus highlights vào 2 vùng cỏ xanh trước Toà C
 export default function MapViewer({ 
-  src = '/assets/map.png', 
+  src = `${process.env.PUBLIC_URL}/assets/map.png`, 
   alt = 'Bản đồ khuôn viên UIT', 
   minScale = 0.6, 
   maxScale = 3 

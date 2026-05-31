@@ -63,7 +63,7 @@ const About = () => {
               transition={{ duration: 0.4 }}
             >
               <img 
-                src="/assets/avt.png" 
+                src={`${process.env.PUBLIC_URL}/assets/avt.png`} 
                 alt="Developer" 
               />
             </motion.div>

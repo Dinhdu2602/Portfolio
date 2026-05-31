@@ -83,7 +83,7 @@ function Graduation() {
                 </div>
                 <motion.div className="graduate-image" whileHover={{ scale: 1.02 }}>
                     <div className="image-placeholder">
-                        <img className="graduate-photo" src="/assets/Avatar3.JPG" alt="Graduate" />
+                        <img className="graduate-photo" src={`${process.env.PUBLIC_URL}/assets/Avatar3.JPG`} alt="Graduate" />
                     </div>
                 </motion.div>
                 <EventCountdown />
@@ -136,7 +136,7 @@ function Graduation() {
                 <h2 className="section-title">Địa điểm</h2>
                 <div className="location-card">
                     <h3>Trường Đại học Công nghệ Thông tin</h3>
-                    <div className="location-image"><img className="school-img" src="/assets/school.png" alt="School" /></div>
+                    <div className="location-image"><img className="school-img" src={`${process.env.PUBLIC_URL}/assets/school.png`} alt="School" /></div>
                     <div className="map-link-row">
                         <a className="map-link" href="https://www.google.com/maps/place/Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+C%C3%B4ng+ngh%E1%BB%87+Th%C3%B4ng+tin+-+%C4%90HQG+TP.HCM/@10.8700141,106.7981832,17z/data=!3m1!4b1!4m6!3m5!1s0x317527587e9ad5bf:0xafa66f9c8be3c91!8m2!3d10.8700089!4d106.8030541!16s%2Fm%2F02qqlmm?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
                             Mở vị trí trên Google Maps
@@ -161,7 +161,7 @@ function Graduation() {
                 <h2 className="section-title">Bản đồ khuôn viên UIT</h2>
                 <p className="section-subtitle">Điểm gặp: sân gạch phía trước Toà C</p>
                 <div className="static-map">
-                    <img src="/assets/map.png" alt="Bản đồ UIT" className="static-map-img" />
+                    <img src={`${process.env.PUBLIC_URL}/assets/map.png`} alt="Bản đồ UIT" className="static-map-img" />
                     <div className="map-script">
                         <strong>Hướng dẫn:</strong>
                         <ol>
